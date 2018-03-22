@@ -103,7 +103,7 @@ $ cd ../poky
 $ git clone git://github.com/meta-qt5/meta-qt5.git
 `
 
-# Seleção do branch de desenvolvimento correto para a aplicação:
+**Seleção do branch de desenvolvimento correto para a aplicação:**
 
 `
 $ cd meta-qtt
@@ -111,7 +111,7 @@ $ git checkout rocko
 $ cd ..
 `
 
-# Modificar o arquivo ".conf/bblayers.conf" para adicionar o layer do meta-qt. A variável BBLAYERS deve ficar da seguinte forma:
+**Modificar o arquivo ".conf/bblayers.conf" para adicionar o layer do meta-qt. A variável BBLAYERS deve ficar da seguinte forma:**
 
 BBLAYERS ?= " \
   $(HOME)/workspace/yocto_rpi3/poky/meta \
